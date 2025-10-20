@@ -1,6 +1,6 @@
 # CS50x - Week 5: Data Structures
 
-This repo contains my solutions for **Week 5** of Harvard's [CS50x](https://pll.harvard.edu/course/cs50-introduction-computer-science) course. The focus this week was on learning the basics of the **data structures**, including:
+This repo contains my solutions for **Week 5** of Harvard's [CS50x](https://pll.harvard.edu/course/cs50-introduction-computer-science) course. The focus this week was on learning the basics of **data structures**, including:
 
 - Structures
 - Singly-Linked Lists
